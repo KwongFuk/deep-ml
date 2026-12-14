@@ -12,4 +12,4 @@ def mse(pred, target):
         float: Mean of squared differences.
     """
     # TODO
-    return ((pred - target)**2).mean().item()
+    return (pred - target).square().mean().item()
